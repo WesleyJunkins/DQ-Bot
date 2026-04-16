@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check \"/Users/wesleyjunkins/Documents/GitHub/DQ Bot/app.js\")"
+    ]
+  }
+}

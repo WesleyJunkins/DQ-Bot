@@ -1,0 +1,52 @@
+/* Reset: remove default margin and padding on all elements */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Full viewport for html/body; hide overflow so no scrollbars appear around the 3D view */
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* Canvas fills the viewport; touch-action prevents browser from capturing touch for gestures */
+#renderCanvas {
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+}
+
+/* Container for the WebXR "Enter VR" button injected by Babylon's default XR experience */
+#xr-button-container {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+/* Enter VR button — styled to match the cyan robot theme */
+#xr-button {
+    padding: 12px 24px;
+    background-color: rgba(0, 65, 150, 0.90);
+    color: #00eeff;
+    border: 1px solid rgba(0, 170, 255, 0.65);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: "Courier New", Courier, monospace;
+    letter-spacing: 1px;
+}
+
+#xr-button:hover {
+    background-color: rgba(0, 100, 200, 0.92);
+}
+
+#xr-button:disabled {
+    background-color: rgba(40, 40, 60, 0.70);
+    color: rgba(0, 200, 255, 0.35);
+    border-color: rgba(0, 120, 200, 0.25);
+    cursor: not-allowed;
+}
